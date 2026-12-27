@@ -11,6 +11,9 @@ A real-world, 100% client-side **Business Intelligence Platform** that transform
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Privacy](https://img.shields.io/badge/Privacy-100%25%20Client--Side-10B981?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+![Live Site](https://img.shields.io/badge/Live%20Website-GitHub%20Pages-00C853?style=flat-square&logo=githubpages&logoColor=white)
+
+**[🌐 Open Live Website → https://harshraj147.github.io/trendpulse/](https://harshraj147.github.io/trendpulse/)**
 
 </div>
 
